@@ -1,0 +1,16 @@
+<h1 class="mb-4">Products</h1>
+<link rel="stylesheet" href="../puplic/style.css">
+
+<div class="row">
+  <% products.forEach(p => { %>
+    <div class="col-md-4">
+      <div class="card mb-3">
+        <div class="card-body">
+          <h5><%= p.name %></h5>
+          <p>$<%= p.price %></p>
+          <p><%= p.description %></p>
+        </div>
+      </div>
+    </div>
+  <% }) %>
+</div>
